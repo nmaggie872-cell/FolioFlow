@@ -60,6 +60,12 @@ API credentials should be stored securely and must not be committed to the publi
 - Improved documentation
 - Enhanced error handling
 - Additional accessibility improvements
+  
+## Live Demo
+
+[Launch FolioFlow](https://folioflow-ai-portfolio-autopilot-for-mjnyamdavaa.ai.studio)
+
+[View Project Case Study](https://mjnyamdavaa.com/folioflow.html)
 
 ## Author
 
